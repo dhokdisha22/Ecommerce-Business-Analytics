@@ -1,0 +1,23 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Raw datasets
+data/raw/
+
+# SQLite database
+ecommerce.db
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# Environment secrets
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
